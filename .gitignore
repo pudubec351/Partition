@@ -1,0 +1,5 @@
+__pycache__/
+audio-ai/
+separated/
+*.mp3
+*.wav
